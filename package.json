@@ -1,0 +1,11 @@
+{
+  "name": "noche-buena-sa-barrio-frenzy",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.165.0"
+  }
+}
